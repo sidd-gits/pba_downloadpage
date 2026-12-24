@@ -11,8 +11,9 @@ scripts: host it anywhere that serves files over HTTPS (GitHub Pages, Cloudflare
 
 Never put the TEST app here.
 
-This folder is its own **public** git repo (`sidd-gits/platebank`, GitHub Pages: Settings →
-Pages → Deploy from branch `main`, folder `/ (root)`). The main private repo ignores it.
+This folder is its own **public** git repo `sidd-gits/pba_downloadpage`, published with GitHub
+Pages (Settings → Pages → Deploy from branch `main`, folder `/ (root)`) at
+**https://sidd-gits.github.io/pba_downloadpage/**. The main private repo ignores it.
 
 ## New APK
 
