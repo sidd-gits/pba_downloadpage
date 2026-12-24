@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>मातोश्री शकुंतलाताई प्लेट बँक — ॲप डाउनलोड</title>
+<link rel="icon" href="favicon.png">
+<style>
+  :root {
+    --bg: #F8F4E9; --card: #FFFFFF; --card-alt: #F2EEE2; --border: #E4DCC8; --border-strong: #C9BE9F;
+    --text: #493426; --muted: #715D4C; --green: #176B3A; --green-dark: #0F522B; --leaf-soft: #E5F1DA;
+    --warn: #7A4A00; --warn-bg: #FFEFCC;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: "Noto Sans Devanagari", "Noto Sans", "Nirmala UI", "Mangal", system-ui, sans-serif;
+    font-size: 18px; line-height: 1.55;
+  }
+  main { max-width: 540px; margin: 0 auto; padding: 20px 16px 40px; }
+  .en { display: block; font-size: 0.82em; color: var(--muted); font-weight: 400; }
+  .top { text-align: center; padding: 8px 0 4px; }
+  .top .jai { font-size: 15px; color: var(--muted); margin: 0 0 12px; }
+  .logo { width: 132px; height: 132px; border-radius: 50%; background: #fff; padding: 6px;
+          box-shadow: 0 2px 10px rgba(73, 52, 38, .12); }
+  h1 { font-size: 27px; line-height: 1.3; margin: 14px 0 2px; }
+  h1 .en { font-size: 17px; margin-top: 2px; }
+  .kendra { font-size: 15px; color: var(--muted); margin: 8px 0 0; }
+
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 20px;
+          margin-top: 20px; box-shadow: 0 1px 4px rgba(73, 52, 38, .06); }
+  .app { display: flex; align-items: center; gap: 14px; }
+  .app img { width: 64px; height: 64px; border-radius: 16px; border: 1px solid var(--border); flex: none; }
+  .app b { font-size: 19px; display: block; line-height: 1.35; }
+  .app small { color: var(--muted); font-size: 14px; }
+  .download {
+    display: block; text-align: center; text-decoration: none; margin-top: 18px;
+    background: var(--green); color: #fff; border-radius: 16px; padding: 16px 12px 14px;
+    font-size: 24px; font-weight: 700; line-height: 1.3; box-shadow: 0 3px 0 var(--green-dark);
+  }
+  .download:active { background: var(--green-dark); transform: translateY(2px); box-shadow: 0 1px 0 var(--green-dark); }
+  .download .en { color: #D6EBDC; font-size: 16px; font-weight: 400; }
+  .download svg { width: 26px; height: 26px; vertical-align: -5px; margin-right: 6px; }
+  .note { font-size: 15px; color: var(--muted); text-align: center; margin: 12px 0 0; }
+
+  h2 { font-size: 22px; margin: 32px 0 4px; }
+  h2 .en { font-size: 15px; }
+  .step { display: flex; gap: 14px; background: var(--card); border: 1px solid var(--border);
+          border-radius: 18px; padding: 16px; margin-top: 14px; }
+  .num { flex: none; width: 38px; height: 38px; border-radius: 50%; background: var(--green); color: #fff;
+         font-weight: 700; font-size: 20px; display: flex; align-items: center; justify-content: center; }
+  .step-body { flex: 1; min-width: 0; }
+  .step-body p { margin: 0; }
+  .step-body p.what { font-weight: 700; font-size: 19px; }
+  .step-body .en { margin-top: 2px; }
+  .tap { font-weight: 700; color: var(--green-dark); }
+  .step-body p.what { margin-bottom: 4px; }
+
+  /* small drawings of what the phone shows; the button to press is outlined */
+  .screen { margin-top: 12px; background: #FBFBFA; border: 1px solid var(--border-strong); border-radius: 14px;
+            padding: 12px 14px; font-family: system-ui, "Noto Sans", sans-serif; font-size: 15px; color: #2B2B2B; }
+  .screen .title { font-weight: 600; margin-bottom: 4px; }
+  .screen .msg { color: #555; font-size: 14px; }
+  .screen .buttons { display: flex; justify-content: flex-end; gap: 10px; margin-top: 10px; flex-wrap: wrap; }
+  .screen .btn { padding: 6px 12px; border-radius: 18px; color: #555; font-weight: 600; font-size: 14px; }
+  .screen .btn.press { color: var(--green-dark); background: var(--leaf-soft); outline: 3px solid var(--green);
+                       outline-offset: 1px; }
+  .screen .press-hint { display: block; text-align: right; font-size: 13px; color: var(--green-dark); font-weight: 700;
+                        margin-top: 6px; font-family: "Noto Sans Devanagari", "Nirmala UI", sans-serif; }
+  .screen .row { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+  .toggle { flex: none; width: 46px; height: 26px; border-radius: 13px; background: var(--green); position: relative;
+            outline: 3px solid var(--green); outline-offset: 2px; }
+  .toggle::after { content: ""; position: absolute; right: 3px; top: 3px; width: 20px; height: 20px;
+                   border-radius: 50%; background: #fff; }
+  .screen .app-line { display: flex; align-items: center; gap: 10px; margin-bottom: 6px; }
+  .screen .app-line img { width: 34px; height: 34px; border-radius: 8px; }
+  .alt { font-size: 14px; color: var(--muted); margin-top: 8px !important; }
+
+  .box { border-radius: 18px; padding: 16px 18px; margin-top: 28px; }
+  .box.good { background: var(--leaf-soft); }
+  .box.warn { background: var(--warn-bg); color: var(--warn); }
+  .box h3 { margin: 0 0 6px; font-size: 19px; }
+  .box ul { margin: 6px 0 0; padding-left: 22px; }
+  .box li { margin: 4px 0; }
+  details { margin-top: 10px; font-size: 14px; }
+  summary { cursor: pointer; font-weight: 600; }
+  code { font-family: Consolas, "Roboto Mono", monospace; font-size: 12px; word-break: break-all;
+         background: rgba(255, 255, 255, .6); padding: 2px 4px; border-radius: 4px; }
+  footer { text-align: center; font-size: 14px; color: var(--muted); margin-top: 32px; }
+</style>
+</head>
+<body>
+<main>
+  <header class="top">
+    <p class="jai">॥ श्री स्वामी समर्थ ॥</p>
+    <img class="logo" src="logo.png" alt="पर्यावरण प्रकृती विभाग">
+    <h1>मातोश्री शकुंतलाताई प्लेट बँक<span class="en">Matoshree Shakuntalatai Plate Bank</span></h1>
+    <p class="kendra">श्री स्वामी समर्थ सेवा केंद्र (दिंडोरी प्रणित)</p>
+  </header>
+
+  <section class="card">
+    <div class="app">
+      <img src="app-icon.png" alt="">
+      <div>
+        <b>प्लेट बँक ॲप — केंद्र व्यवस्थापकांसाठी</b>
+        <small>आवृत्ती 1.2.0 · 55 MB · Android 7 किंवा नवीन<br>Version 1.2.0 · for kendra managers</small>
+      </div>
+    </div>
+    <a class="download" href="MatoshreePlateBank.apk" type="application/vnd.android.package-archive" download>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>ॲप डाउनलोड करा
+      <span class="en">Download the app</span>
+    </a>
+    <p class="note">फक्त Android फोनसाठी (iPhone साठी नाही). खालच्या पायऱ्या पाहून इंस्टॉल करा.<br>Android phones only. Install with the steps below.</p>
+  </section>
+
+  <h2>इंस्टॉल कसे करायचे<span class="en">How to install — 5 steps, about 2 minutes</span></h2>
+
+  <div class="step">
+    <div class="num">1</div>
+    <div class="step-body">
+      <p class="what">वरचे हिरवे बटण दाबा</p>
+      <p>Chrome विचारेल की ही फाईल ठेवायची का — <span class="tap">Download anyway</span> दाबा.</p>
+      <span class="en">Tap the green button. Chrome asks whether to keep the file: tap “Download anyway”.</span>
+      <div class="screen">
+        <div class="msg">This type of file can harm your device. Do you want to keep MatoshreePlateBank.apk anyway?</div>
+        <div class="buttons"><span class="btn">Cancel</span><span class="btn press">Download anyway</span></div>
+        <span class="press-hint">↑ हे दाबा</span>
+      </div>
+      <p class="alt">काही फोनवर “Keep” किंवा “Download” असे लिहिलेले असते.</p>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="num">2</div>
+    <div class="step-body">
+      <p class="what">डाउनलोड झालेली फाईल उघडा</p>
+      <p>डाउनलोड पूर्ण झाल्यावर खाली <span class="tap">Open</span> दाबा.</p>
+      <span class="en">When the download finishes, tap “Open”.</span>
+      <div class="screen">
+        <div class="title">MatoshreePlateBank.apk</div>
+        <div class="msg">✓ Download complete · 55 MB</div>
+        <div class="buttons"><span class="btn press">Open</span></div>
+        <span class="press-hint">↑ हे दाबा</span>
+      </div>
+      <p class="alt">“Open” दिसले नाही तर: वरून नोटिफिकेशन खाली ओढा आणि MatoshreePlateBank.apk वर दाबा, किंवा Chrome → ⋮ → Downloads.</p>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="num">3</div>
+    <div class="step-body">
+      <p class="what">परवानगी द्या (फक्त पहिल्यांदा)</p>
+      <p>फोन सांगेल की या ठिकाणाहून ॲप इंस्टॉल करायला परवानगी नाही. <span class="tap">Settings</span> दाबा → <span class="tap">Allow from this source</span> चालू करा → मागे (◁) या.</p>
+      <span class="en">The phone says it can't install apps from this source yet. Tap “Settings”, turn on “Allow from this source”, then go back.</span>
+      <div class="screen">
+        <div class="msg">For your security, your phone is not allowed to install unknown apps from this source.</div>
+        <div class="buttons"><span class="btn">Cancel</span><span class="btn press">Settings</span></div>
+      </div>
+      <div class="screen">
+        <div class="title">Install unknown apps · Chrome</div>
+        <div class="row"><span>Allow from this source</span><span class="toggle" aria-label="चालू"></span></div>
+        <span class="press-hint">↑ हे चालू करा, मग मागे या</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="num">4</div>
+    <div class="step-body">
+      <p class="what">Install दाबा</p>
+      <p>ॲपचे नाव व लोगो तपासा आणि <span class="tap">Install</span> दाबा.</p>
+      <span class="en">Check the name and logo, then tap “Install”.</span>
+      <div class="screen">
+        <div class="app-line"><img src="app-icon.png" alt=""><span class="title">मातोश्री शकुंतलाताई प्लेट बँक</span></div>
+        <div class="msg">Do you want to install this app?</div>
+        <div class="buttons"><span class="btn">Cancel</span><span class="btn press">Install</span></div>
+        <span class="press-hint">↑ हे दाबा</span>
+      </div>
+      <p class="alt">Google Play Protect “Scan app” असे विचारल्यास <span class="tap">Scan app</span> दाबा, मग <span class="tap">Install</span>.<br>If Play Protect asks, tap “Scan app”, then “Install”.</p>
+    </div>
+  </div>
+
+  <div class="step">
+    <div class="num">5</div>
+    <div class="step-body">
+      <p class="what">ॲप उघडा आणि लॉगिन करा</p>
+      <p>भाषा निवडा. लॉगिन पानावर:</p>
+      <ul style="margin:8px 0 0;padding-left:20px">
+        <li><b>युजरनेम (मोबाईल नंबर)</b> = तुमचा मोबाईल नंबर</li>
+        <li><b>पासवर्ड</b> = कार्यालयाने दिलेला तात्पुरता पासवर्ड</li>
+        <li><span class="tap">आत या</span> दाबा, मग स्वतःचा नवीन पासवर्ड ठेवा</li>
+      </ul>
+      <p class="alt">“ईमेल (प्रशासक)” असे दिसल्यास खालचे <span class="tap">मोबाईल नंबरने लॉगिन करा</span> दाबा.</p>
+      <span class="en">Open the app and choose a language. Username = your mobile number, password = the temporary one from the office, tap “Log in”, then set your own new password.</span>
+    </div>
+  </div>
+
+  <div class="box good">
+    <h3>पुढच्या सुधारणा आपोआप<span class="en">Later fixes come by themselves</span></h3>
+    ॲप एकदाच इंस्टॉल करायचे. नवीन सुधारणा ॲप उघडल्यावर आपोआप येतात — पुन्हा डाउनलोड करायची गरज नाही.
+    <span class="en">Install once. Updates arrive when you open the app.</span>
+  </div>
+
+  <div class="box warn">
+    <h3>सुरक्षिततेसाठी<span class="en">Stay safe</span></h3>
+    <ul>
+      <li>ॲप फक्त या पेजवरून डाउनलोड करा. WhatsApp वर आलेली APK फाईल उघडू नका.</li>
+      <li>ॲपचे नाव <b>मातोश्री शकुंतलाताई प्लेट बँक</b> व वरचा लोगो असावा.</li>
+      <li>तुमचा पासवर्ड कोणालाही सांगू नका — कार्यालयसुद्धा कधी विचारणार नाही.</li>
+    </ul>
+    <span class="en">Download only from this page, check the name and logo, never share your password.</span>
+    <details>
+      <summary>फाईल तपासणी (तांत्रिक) · File check</summary>
+      <p>MatoshreePlateBank.apk · 1.2.0 (11) · 57,566,444 bytes<br>
+      SHA-256: <code>f444fa23ba3c43e29dc6bd11c1a9c602e11201a2c6ce11c027e501dc27f881c1</code></p>
+    </details>
+  </div>
+
+  <footer>
+    अडचण आल्यास मुख्य कार्यालयाशी संपर्क करा<br><span class="en">Need help? Contact the head office.</span><br>
+    मुख्य शाखा: मातोश्री शकुंतलाताई कृषी भवन, दिंडोरी, जि. नाशिक
+  </footer>
+</main>
+</body>
+</html>
